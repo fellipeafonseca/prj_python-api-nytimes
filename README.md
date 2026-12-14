@@ -40,6 +40,11 @@ v
 
 ---
 
+## 📄 Documentação Técnica
+* [⚙️ SDD (Solution Design Document)](./docs/SDD.md) — Especificação da arquitetura em camadas, contratos de validação, integridade de dados e evolução de segurança.
+
+---
+
 ## 🛠️ Tecnologias Utilizadas
 
 - **Python 3.11**
